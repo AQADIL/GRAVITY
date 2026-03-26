@@ -1,0 +1,21 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/.python-version
+*.pyc
+
+# Secrets
+backend/.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Vite/Tailwind caches
+frontend/.vite/
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
